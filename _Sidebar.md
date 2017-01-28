@@ -1,7 +1,6 @@
-## Important links
+#### Important links
 - [Documentation](http://docs.shippable.com/)
 - [Shippable status](http://status.shippable.com)
-- [Support Issues](https://github.com/Shippable/support/issues)
 
 ## Release Notes
 - [Upcoming](https://github.com/Shippable/pm/wiki/upcoming)
