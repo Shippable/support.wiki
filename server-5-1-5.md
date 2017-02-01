@@ -43,6 +43,7 @@ All features and fixes in the [5.1.4](https://github.com/Shippable/pm/wiki/5-1-4
 
 - **New swarm nodes can be added without resetting existing install**: Steps to add a new swarm node:
      - Update `usr/machines.json` file to add a new entry in the array.
+
           ```
           {
             "group": "services",
@@ -55,6 +56,7 @@ All features and fixes in the [5.1.4](https://github.com/Shippable/pm/wiki/5-1-4
             "arch": "x86"
           }
           ```
+          
      - Run installer `./base.sh --release <version>`
      - Installer will ask user to run a command on the new machine
      - Run that command and type `Y` in the installer prompt
