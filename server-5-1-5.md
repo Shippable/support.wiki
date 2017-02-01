@@ -14,7 +14,7 @@ All features and fixes in the [5.1.4](https://github.com/Shippable/pm/wiki/5-1-4
      - Logged in Bitbucket Server user runs into infinite login redirection loop
      - Removing a `masterIntegration` from the `state.json` file does not remove the corresponding service
 
-- [Upgrading to Server 5.1.5](#upgrading-to-Server-515)
+- [Upgrading to Server 5.1.5](#upgrading-to-server-515)
      - Pre-installation
      - During installation
      - Post installation
