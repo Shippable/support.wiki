@@ -41,7 +41,24 @@ All features and fixes in the [5.1.4](https://github.com/Shippable/pm/wiki/5-1-4
      - Added `state.json` validation before and after each section
      - Skips image download if already pulled
 
-- **New swarm nodes can be added without resetting existing install**: details to be updated
+- **New swarm nodes can be added without resetting existing install**: Steps to add a new swarm node:
+     - Update `usr/machines.json` file to add a new entry in the array.
+          ```
+          {
+            "group": "services",
+            "ip" : "<ip of machine>",
+            "name": "<name of machine>", //should not be the same as any existing machine
+            "login": "root",
+            "dataMount": "/usr",
+            "cores": 2,
+            "memory": 4096,
+            "arch": "x86"
+          }
+          ```
+     - Run installer `./base.sh --release <version>`
+     - Installer will ask user to run a command on the new machine
+     - Run that command and type `Y` in the installer prompt
+     - Installer will add the new machine as a `ms` (MicroService) host and install Docker on it without re-initializing the existing cluster
 
 ## Fixes
 
@@ -91,19 +108,23 @@ All features and fixes in the [5.1.4](https://github.com/Shippable/pm/wiki/5-1-4
      - [ ] Ensure `state.json` has the right flags set for `.machines`:
 
           * Service Machines:
+
               ```
                 "isDockerInstalled": true,
                 "isDockerInitialized": true,
                 "isWorkerInitialized": true,
                 "sshSuccessful": true
               ```
+
           * Swarm Machine:
+
               ```
                 "isMasterInitialized": true,
                 "isDockerInitialized": true,
                 "isDockerInstalled": true,
                 "sshSuccessful": true
               ```
+
           * Database Machine: No change
 
     - [ ] Run `sudo apt-get update` on all machines
