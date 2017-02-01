@@ -69,10 +69,11 @@ All features and fixes in the [5.1.4](https://github.com/Shippable/pm/wiki/5-1-4
 
 
 ## Upgrading to Server 5.1.5
+To upgrade Shippable Server, follow the instructions below. All steps in the upgrade happen on the Swarm Master machine except when noted otherwise.
 
 - **Pre-installation**:
 
-     - [ ] Backup the `usr/state.json` file and the Postgres database
+     - [ ] Backup the [`usr/state.json` file](http://docs.shippable.com/server/backup-restore-procedures/#backup-installer) and the [Postgres database](http://docs.shippable.com/server/backup-restore-procedures/#backup-Postgres) (on the core machine)
      - [ ] Pull the latest code by running the following:
           - `git fetch`
           - `git tag`
