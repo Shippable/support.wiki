@@ -33,8 +33,6 @@ All features and fixes in the [5.1.4](https://github.com/Shippable/pm/wiki/5-1-4
           - `wwwPort`, `redisUrl`,`jobConsoleBatchSize`, `jobConsoleBufferTimeInterval`, `defaultCronLoopHours`, `apiRetryInterval`, `vortexUrl`, `truck` are not null fields. Where as `awsAccountId`, `hubspotTimeLimit`, `hubspotListId` and `hubspotShouldSimulate` are nullable fields.
           - Value of `awsAccountId` should be taken from existing envs of www: `AWS_ACCOUNT_ID`.
           - Value of `defaultCronLoopHours` should be taken from existing envs of cron: `DEFAULT_CRON_LOOP_HOURS`.
-     - Kubernetes Integration: Added data for enabling kubernetes integration. This needs the following changes in `state.json` to work:
-          - add the following object in `masterIntegrations` array.  `{ "type": "deploy", "name": "KUBERNETES" }`
      - `systemSettings` now includes `ircBotNick` for IRC notification: This can be used to enable IRC notification
      - Pulls new image versions, verifies settings before stopping services for an upgrade
      - Stops all stateless services before upgrading: This ensures the services will always have the latest ENVs.
@@ -106,7 +104,6 @@ To upgrade Shippable Server, follow the instructions below. All steps in the upg
               - Ensure `truck` is set to false
               - Ensure `redisUrl`  & `vortexURL` needs to be set correctly
 
-     - [ ] Enable kubernetes integration by adding the following object into `state.json`: `masterIntegrations array`.  `{ "type": "deploy", "name": "KUBERNETES" }`
      - [ ] Update systemSettings in `state.json` by copying the  `"ircBotNick": "shippable",` from the `state.json.example` file for irc notifications
      - [ ] Ensure `state.json` has the right flags set for `.machines`:
 
