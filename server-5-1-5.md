@@ -134,4 +134,6 @@ To upgrade Shippable Server, follow the instructions below. All steps in the upg
     - [ ] Run `sudo ./base.sh --release v5.1.5`
 
 - **Post installation**:
+    - [ ] Stop the runSh/mexec container manually before resetting the systemNodes
+    - [ ] Verify runsh/mexec are running the latest version
     - [ ] Reset all system nodes
