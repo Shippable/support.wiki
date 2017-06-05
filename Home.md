@@ -6,6 +6,7 @@ This wiki tracks the features, fixes and known issues of Shippable's production 
 
 | Release | Date |
 |---------|------|
+| [5.6.1](https://github.com/Shippable/support/wiki/5-6-1) | 09:00am PST, Monday, June 05, 2017 |
 | [5.5.5](https://github.com/Shippable/support/wiki/5-5-5) | 12:00am PST, Friday, May 26, 2017 |
 | [5.5.4](https://github.com/Shippable/support/wiki/5-5-4) | 12:00am PST, Friday, May 19, 2017 |
 | [5.5.3](https://github.com/Shippable/support/wiki/5-5-3) | 02:00am PST, Thursday, May 11, 2017 |
