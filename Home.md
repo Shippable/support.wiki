@@ -1,9 +1,8 @@
-Welcome to the Shippable's Release Notes wiki!
+### Shippable Release Notes have moved!
+You can find them here: https://github.com/Shippable/admiral/releases
 
 
-### NOTE
-Shippable release notes have moved.  You can find them here: https://github.com/Shippable/admiral/releases
-
+### past notes
 This wiki tracks the features, fixes and known issues of Shippable's production releases.
 
 | Release | Date |
