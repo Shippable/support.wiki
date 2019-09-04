@@ -16,7 +16,7 @@ This page will list known issues in the Shippable SaaS platform that are current
 
 ***
 
-**Problem:** My gitRepo resource with a Bitbucket integration is no longer triggering my pipeline
+**Problem:** My gitRepo resource with a Bitbucket integration is failing to clone
 
 **Solution:** Send an email to support@shippable.com providing your subscription name.  We will send you the public key that needs to be added to the repository in order to restore functionality.
 
