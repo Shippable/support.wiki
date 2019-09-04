@@ -6,9 +6,15 @@ This page will list known issues in the Shippable SaaS platform that are current
 
 **Solution:** log out of shippable (https://app.shippable.com/logout) and log back in.  Navigate to the "account profile" page and click "sync".
 
+
+***
+
+
 **Problem:** My builds for my private Bitbucket repositories are failing
 
 **Solution:** Navigate to the [project settings page](http://docs.shippable.com/platform/management/project/settings/#project-settings) for the failing repository.  Click the "reset all keys" button.
+
+***
 
 **Problem:** My gitRepo resource with a Bitbucket integration is no longer triggering my pipeline
 
