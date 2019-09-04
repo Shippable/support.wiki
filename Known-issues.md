@@ -4,7 +4,7 @@ This page will list known issues in the Shippable SaaS platform that are current
 
 **Problem:** I can't see my Bitbucket projects
 
-**Solution:** log out of shippable (https://app.shippable.com/logout) and log back in.  Navigate to the "account profile" page and click "sync".
+**Solution:** log out of shippable (https://app.shippable.com/logout) and log back in.  You will need to reauthorize through Bitbucket. Navigate to the "account profile" page and click "sync".
 
 
 ***
