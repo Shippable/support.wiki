@@ -4,7 +4,7 @@ This page will list known issues in the Shippable SaaS platform that are current
 
 **Problem:** I can't see my Bitbucket projects
 
-**Solution:** Log out of shippable (https://app.shippable.com/logout) and log back in.  You will need to reauthorize through Bitbucket. Navigate to "Profile" page from the left navbar and click "sync".
+**Solution:** Log out of Shippable (https://app.shippable.com/logout) and log back in.  You will need to reauthorize through Bitbucket. Navigate to "Profile" page from the left navbar and click "Sync".
 
 ---
 
@@ -14,7 +14,7 @@ This page will list known issues in the Shippable SaaS platform that are current
 
 ***
 
-**Problem:** gitRepo resource with Bitbucket integration is failing to clone
+**Problem:** gitRepo resource with Bitbucket integration fails to clone
 
 **Solution:** Send an email to support@shippable.com providing your Subscription name.  We will send you the public key that needs to be added to the repository in order to restore functionality.
 
